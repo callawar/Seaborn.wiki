@@ -2,7 +2,7 @@
 
 **To view the names of all the builtin Seaborn datasets**
 
-import searborn as sns
+import searborn as sns<br>
 import pandas as pd
 import matplotlib.pyplot as plt
 sns.get_dataset_names()
