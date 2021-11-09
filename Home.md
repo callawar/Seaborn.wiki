@@ -1,0 +1,26 @@
+## **Seaborn Visualization Examples:**
+
+**To view the names of all the builtin Seaborn datasets**
+
+import searborn as sns
+import pandas as pd
+import matplotlib.pyplot as plt
+sns.get_dataset_names()
+
+**To load dataset "titanic"**
+
+df = sns.load_dataset('titanic')
+
+**To get an "Count plot" bar chart to view where passengers came from**
+
+sns.countplot(x='embark_town',data=df)
+
+**To display "age" distribution as a plot**
+
+sns.kdeplot(x = 'age', data = df, color = 'red')
+
+**To display a distribution plot**
+
+sns.displot(x='age',kde = True, bins = 5, data = df)
+
+
