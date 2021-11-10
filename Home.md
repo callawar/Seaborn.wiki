@@ -11,6 +11,10 @@ sns.get_dataset_names()<br>
 
 df = sns.load_dataset('titanic')
 
+**To view the top 5 of the dataset**
+
+tips.head()
+
 **To get an "Count plot" bar chart to view where passengers came from**
 
 sns.countplot(x='embark_town',data=df)
